@@ -1,0 +1,17 @@
+{
+  "name": "xipdrive-plugins",
+  "plugins": [
+    {
+      "name": "xipdrive",
+      "source": {
+        "source": "local",
+        "path": "./plugins/xipdrive"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

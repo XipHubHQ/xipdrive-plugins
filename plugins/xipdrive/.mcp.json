@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xipdrive": {
+      "type": "http",
+      "url": "https://mcp.xipdrive.com/mcp"
+    }
+  }
+}

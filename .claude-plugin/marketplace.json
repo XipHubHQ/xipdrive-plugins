@@ -1,0 +1,15 @@
+{
+  "name": "xipdrive-plugins",
+  "description": "Find, read and save your XipDrive files.",
+  "owner": {
+    "name": "XipHub"
+  },
+  "plugins": [
+    {
+      "name": "xipdrive",
+      "source": "./plugins/xipdrive",
+      "description": "Find, read and save your XipDrive files.",
+      "category": "Productivity"
+    }
+  ]
+}

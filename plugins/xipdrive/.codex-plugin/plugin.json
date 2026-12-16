@@ -1,0 +1,27 @@
+{
+  "name": "xipdrive",
+  "version": "0.1.0",
+  "description": "Find, read and save your XipDrive files.",
+  "author": {
+    "name": "XipHub"
+  },
+  "repository": "https://github.com/XipHubHQ/xipdrive-plugins",
+  "license": "MIT",
+  "homepage": "https://xipdrive.com/?utm_source=codex-plugins&utm_medium=referral",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "XipDrive",
+    "shortDescription": "Find, read and save files",
+    "longDescription": "Search and read the files in your XipDrive account and teams, get download links and save new files. It can't change or delete a file.",
+    "developerName": "XipHub",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://xipdrive.com/?utm_source=codex-plugins&utm_medium=referral",
+    "supportURL": "https://xipdrive.com/contact/?utm_source=codex-plugins&utm_medium=referral",
+    "privacyPolicyURL": "https://xipdrive.com/legal/privacy/?utm_source=codex-plugins&utm_medium=referral",
+    "termsOfServiceURL": "https://xipdrive.com/legal/terms/?utm_source=codex-plugins&utm_medium=referral",
+    "composerIcon": "./.claude-plugin/icon.png",
+    "logo": "./.claude-plugin/icon.png"
+  }
+}
