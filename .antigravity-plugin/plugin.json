@@ -1,0 +1,12 @@
+{
+  "name": "xipdrive",
+  "version": "0.1.0",
+  "description": "Find, read and save your XipDrive files.",
+  "author": {
+    "name": "XipHub"
+  },
+  "repository": "https://github.com/XipHubHQ/xipdrive-plugins",
+  "license": "MIT",
+  "displayName": "XipDrive",
+  "homepage": "https://xipdrive.com/?utm_source=antigravity-plugins&utm_medium=referral"
+}

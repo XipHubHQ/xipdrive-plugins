@@ -1,0 +1,15 @@
+{
+  "name": "xipdrive",
+  "version": "0.1.0",
+  "description": "Find, read and save your XipDrive files.",
+  "mcpServers": {
+    "xipdrive": {
+      "url": "https://mcp.xipdrive.com/mcp",
+      "type": "http",
+      "oauth": {
+        "enabled": true,
+        "clientId": "https://xipdrive.com/auth/clients/gemini-cli.json"
+      }
+    }
+  }
+}
