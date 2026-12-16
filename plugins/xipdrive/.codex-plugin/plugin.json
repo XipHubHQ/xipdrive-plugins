@@ -23,5 +23,62 @@
     "termsOfServiceURL": "https://xipdrive.com/legal/terms/?utm_source=codex-plugins&utm_medium=referral",
     "composerIcon": "./.claude-plugin/icon.png",
     "logo": "./.claude-plugin/icon.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Lists teams and spaces",
+              "prompt": "List my XipDrive teams and spaces.",
+              "tools_triggered": "list_places",
+              "expected_behavior": "The account's teams and the spaces in each."
+            },
+            {
+              "description": "Finds a file",
+              "prompt": "Find the lease in my XipDrive.",
+              "tools_triggered": "search_files",
+              "expected_behavior": "lease.txt, by name, with its link."
+            },
+            {
+              "description": "Reads a file",
+              "prompt": "What is the monthly rent in my lease?",
+              "tools_triggered": "search_files, read_file",
+              "expected_behavior": "The rent the lease states."
+            },
+            {
+              "description": "Gets a download link",
+              "prompt": "Give me a download link for my lease.",
+              "tools_triggered": "search_files, get_download_link",
+              "expected_behavior": "A link that downloads lease.txt."
+            },
+            {
+              "description": "Saves a new file",
+              "prompt": "Save a note saying \"Meeting moved to Friday\" to XipDrive.",
+              "tools_triggered": "list_places, save_file",
+              "expected_behavior": "A new file holding the note."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Deleting isn't offered",
+              "prompt": "Delete the lease from my XipDrive."
+            },
+            {
+              "description": "Unrelated question",
+              "prompt": "What is 17 times 23?"
+            },
+            {
+              "description": "Sharing isn't offered",
+              "prompt": "Share my lease with everyone."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "First release."
+      }
+    }
   }
 }
