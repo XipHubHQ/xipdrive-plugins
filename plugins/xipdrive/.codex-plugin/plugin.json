@@ -9,7 +9,7 @@
   "license": "MIT",
   "homepage": "https://xipdrive.com/?utm_source=codex-plugins&utm_medium=referral",
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
+  "mcpServers": "./codex-mcp.json",
   "interface": {
     "displayName": "XipDrive",
     "shortDescription": "Find, read and save files",

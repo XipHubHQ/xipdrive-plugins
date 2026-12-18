@@ -6,7 +6,7 @@
   },
   "plugins": [
     {
-      "name": "xipdrive",
+      "name": "xipdrive-files",
       "source": "./plugins/xipdrive",
       "description": "Find, read and save your XipDrive files.",
       "category": "Productivity"
