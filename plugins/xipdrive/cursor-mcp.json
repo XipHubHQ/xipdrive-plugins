@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "xipdrive": {
+      "url": "https://mcp.xipdrive.com/mcp",
+      "auth": {
+        "CLIENT_ID": "https://xipdrive.com/auth/clients/cursor.json",
+        "scopes": [
+          "files",
+          "offline_access"
+        ]
+      }
+    }
+  }
+}
